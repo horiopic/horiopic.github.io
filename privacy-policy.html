@@ -31,14 +31,14 @@
 
     <div id="lang-vi">
       <h1>Chính sách Quyền riêng tư — Ứng dụng Hori</h1>
-      <p class="meta">Cập nhật lần cuối: 12/12/2026 · Email hỗ trợ: <a href="mailto:horiopic@gmail.com">horiopic@gmail.com</a></p>
+      <p class="meta">Cập nhật lần cuối: 13/12/2026 · Email hỗ trợ: <a href="mailto:horiopic@gmail.com">horiopic@gmail.com</a></p>
 
       <div class="box">
-        <strong>Tóm tắt nhanh:</strong> Hori lưu toàn bộ dữ liệu học tập ngay trên điện thoại của bạn, không tạo tài khoản đám mây, không bán dữ liệu cá nhân. Ứng dụng sử dụng Google AdMob để hiển thị quảng cáo duy trì hoạt động miễn phí.
+        <strong>Tóm tắt nhanh:</strong> Hori cho phép tự học hoàn toàn ngoại tuyến không cần tài khoản. Nếu bạn tự nguyện tham gia tính năng <strong>Phòng học CLB (Hori Club)</strong>, dữ liệu phòng học và bản ghi âm bài tập được lưu bảo mật riêng tư (chỉ bạn, Quản trị viên và Mentor trong đúng phòng học đó được quyền truy cập) và có nút xóa toàn bộ tài khoản/dữ liệu ngay trong ứng dụng.
       </div>
 
-      <h2>1. Dữ liệu được lưu trữ trên thiết bị</h2>
-      <p>Các chủ đề học tập, thẻ lặp lại ngắt quãng (SRS), lịch sử chuỗi ngày học (Streak), điểm trò chơi và bản ghi âm luyện nói của bạn được lưu trữ <strong>cục bộ ngay trên bộ nhớ thiết bị của bạn</strong>. Nhà phát triển Hori không vận hành máy chủ riêng để thu thập hay lưu giữ các dữ liệu này.</p>
+      <h2>1. Dữ liệu tự học cục bộ &amp; Dữ liệu Phòng học CLB (Tùy chọn)</h2>
+      <p>Các chủ đề tự học, thẻ lặp lại ngắt quãng (SRS), chuỗi ngày học (Streak) và điểm trò chơi được lưu <strong>cục bộ trên điện thoại của bạn</strong>. Khi bạn chủ động đăng ký/đăng nhập tính năng <strong>Phòng học CLB (Hori Club)</strong>, ứng dụng lưu trữ thông tin cần thiết trên máy chủ đám mây bảo mật (Supabase — khu vực Singapore) gồm: email đăng nhập, tên hiển thị, ảnh đại diện (tùy chọn tải lên kho riêng tư Private Storage hoặc chọn biểu tượng Hori có sẵn), vai trò trong phòng học, tin nhắn nhóm chat riêng của phòng, bài tập, tiến độ hoàn thành và bản ghi âm bài nộp của bạn (bảo vệ chặt bởi phân quyền RLS theo từng phòng học).</p>
 
       <h2>2. Quyền Micro (RECORD_AUDIO) & Nhận diện giọng nói</h2>
       <p>Hori chỉ yêu cầu quyền truy cập Micro khi bạn chủ động chạm nút ghi âm để luyện phát âm tiếng Hàn hoặc thực hiện bài thi thử mô phỏng. Bản ghi âm được lưu trên thiết bị của bạn. Trong trường hợp bạn chủ động nhập khóa API cá nhân (ví dụ Google Gemini API, Azure Speech hoặc ElevenLabs) và bấm nút đánh giá AI, dữ liệu âm thanh hoặc văn bản cần xử lý sẽ được gửi trực tiếp từ thiết bị của bạn tới nhà cung cấp AI đó theo chính sách bảo mật của họ. Khóa API bạn nhập được mã hóa cục bộ bằng Android Keystore.</p>
@@ -46,8 +46,12 @@
       <h2>3. Quảng cáo bên thứ ba (Google AdMob)</h2>
       <p>Hori sử dụng dịch vụ quảng cáo <strong>Google Mobile Ads (AdMob)</strong>. Google và các đối tác quảng cáo có thể thu thập và sử dụng Mã quảng cáo thiết bị (Advertising ID), địa chỉ IP (ước lượng vị trí gần đúng), thông tin chẩn đoán ứng dụng và tương tác quảng cáo nhằm phân phối quảng cáo phù hợp và phòng chống gian lận. Bạn có thể tìm hiểu thêm tại <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Chính sách quảng cáo của Google</a> và quản lý tùy chọn quảng cáo trực tiếp trong phần <em>Cài đặt → Pháp lý, Quyền riêng tư &amp; Hỗ trợ</em> của ứng dụng.</p>
 
-      <h2>4. Quyền xóa dữ liệu</h2>
-      <p>Vì toàn bộ dữ liệu học tập và bản ghi âm nằm trực tiếp trên thiết bị của bạn, bạn có toàn quyền xóa vĩnh viễn dữ liệu bất kỳ lúc nào bằng cách gỡ cài đặt ứng dụng Hori hoặc vào <em>Cài đặt điện thoại → Ứng dụng → Hori → Lưu trữ → Xóa dữ liệu</em>.</p>
+      <h2>4. Quyền xóa tài khoản &amp; xóa dữ liệu (Data &amp; Account Deletion)</h2>
+      <p>Bạn có toàn quyền xóa dữ liệu bất kỳ lúc nào:</p>
+      <ul>
+        <li><strong>Xóa dữ liệu Phòng học CLB trên đám mây:</strong> Mở ứng dụng <em>Hori → Phòng học CLB → Tab Thành viên → bấm "Xóa tài khoản &amp; toàn bộ dữ liệu Hori Club"</em> (xóa ngay lập tức toàn bộ tin nhắn chat, ảnh đại diện, bài nộp, ghi âm và tư cách phòng học của bạn), hoặc gửi email yêu cầu xóa về <a href="mailto:horiopic@gmail.com">horiopic@gmail.com</a> (xử lý trong vòng 72 giờ).</li>
+        <li><strong>Xóa dữ liệu tự học cục bộ trên máy:</strong> Gỡ cài đặt ứng dụng hoặc chọn <em>Cài đặt điện thoại → Ứng dụng → Hori → Lưu trữ → Xóa dữ liệu</em>.</li>
+      </ul>
 
       <h2>5. Quyền riêng tư của trẻ em</h2>
       <p>Hori được thiết kế phục vụ người học tiếng Hàn từ <strong>13 tuổi trở lên</strong> (học sinh THPT, sinh viên, người đi làm). Chúng tôi không cố ý thu thập thông tin cá nhân từ trẻ em dưới 13 tuổi.</p>
@@ -58,14 +62,14 @@
 
     <div id="lang-en" class="hidden">
       <h1>Privacy Policy — Hori App</h1>
-      <p class="meta">Last Updated: December 12, 2026 · Support Email: <a href="mailto:horiopic@gmail.com">horiopic@gmail.com</a></p>
+      <p class="meta">Last Updated: December 13, 2026 · Support Email: <a href="mailto:horiopic@gmail.com">horiopic@gmail.com</a></p>
 
       <div class="box">
-        <strong>Summary:</strong> Hori stores your study topics, SRS flashcards, streak history, and voice recordings locally on your device. We do not operate personal user accounts or sell personal data. The app uses Google AdMob to display ads so the app can remain free.
+        <strong>Summary:</strong> Hori works fully offline without requiring an account. If you optionally join the <strong>Hori Club Classroom</strong> feature, classroom progress and submitted speaking recordings are stored securely in private cloud storage accessible only to you and your room's Admin/Mentors, with one-tap in-app deletion.
       </div>
 
-      <h2>1. Locally Stored Data</h2>
-      <p>All study topics, spaced-repetition (SRS) cards, streak logs, game high scores, and mock-exam voice recordings are stored <strong>locally on your Android device</strong>. The developer does not collect or store this personal study content on external developer servers.</p>
+      <h2>1. Local Study Data &amp; Optional Hori Club Cloud Data</h2>
+      <p>Personal study topics, SRS flashcards, streak logs, and game scores are stored <strong>locally on your Android device</strong>. If you optionally create an account to join <strong>Hori Club</strong>, we store your sign-in email, display name, optional profile avatar (preset icon or compressed photo in private storage), classroom membership/role, private room chat messages, assignments, progress, and submitted voice recordings on Supabase (Singapore region) protected by PostgreSQL Row-Level Security (RLS) and private storage buckets. In-app message reporting and Admin/Mentor moderation tools are built in.</p>
 
       <h2>2. Microphone Permission (RECORD_AUDIO) &amp; Optional AI Services</h2>
       <p>Hori requests microphone access only when you tap the record button for Korean pronunciation practice or mock speaking interviews. Recordings stay on your device. If you optionally supply your own API key (such as Google Gemini, Azure AI Speech, or ElevenLabs) and explicitly request AI analysis, the selected audio or text is sent directly from your device to that provider under their respective privacy policy. User-supplied API keys are encrypted locally using Android Keystore.</p>
@@ -73,8 +77,12 @@
       <h2>3. Third-Party Advertising (Google AdMob)</h2>
       <p>Hori uses <strong>Google Mobile Ads (AdMob)</strong> and the <strong>Google User Messaging Platform (UMP)</strong> to display ads and respect regional consent choices. Google and its advertising partners may collect device identifiers (such as Android Advertising ID), approximate location derived from IP address, diagnostics, and ad interaction data in accordance with <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google's Advertising Policies</a>. Users in applicable regions can update consent preferences anytime in <em>Settings → Legal, Privacy &amp; Support</em>.</p>
 
-      <h2>4. Data Deletion</h2>
-      <p>Because your learning data is stored locally on your device, you can permanently delete all data at any time by uninstalling Hori or clearing app storage via <em>Android Settings → Apps → Hori → Storage → Clear Data</em>.</p>
+      <h2>4. Account &amp; Data Deletion</h2>
+      <p>You may permanently delete your data at any time:</p>
+      <ul>
+        <li><strong>Delete Hori Club cloud data:</strong> In the app, go to <em>Hori Club → Members tab → "Xóa tài khoản &amp; toàn bộ dữ liệu Hori Club"</em> to immediately erase your chat messages, profile avatar, submissions, recordings, and memberships, or email <a href="mailto:horiopic@gmail.com">horiopic@gmail.com</a> (processed within 72 hours).</li>
+        <li><strong>Delete local study data:</strong> Uninstall Hori or clear app storage via <em>Android Settings → Apps → Hori → Storage → Clear Data</em>.</li>
+      </ul>
 
       <h2>5. Children's Privacy</h2>
       <p>Hori is intended for Korean language learners aged <strong>13 and older</strong>. We do not knowingly collect personal information from children under 13.</p>
